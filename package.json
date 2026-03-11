@@ -23,7 +23,7 @@
     "delay": "^5.0.0",
     "escape-html": "^1.0.3",
     "figlet": "^1.5.2",
-    "file-type": "16.5.3",
+    "file-type": "21.3.1",
     "filereader": "^0.10.3",
     "fluent-ffmpeg": "2.1.2",
     "form-data": "4.0.0",
